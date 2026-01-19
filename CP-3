@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main() {
+    int n;
+    scanf("%d", &n);
+
+    for (int i = 0; i < n; i++) {
+        int l, w, h;
+        scanf("%d %d %d", &l, &w, &h);
+
+        // Tunnel height is 41 feet
+        if (h < 41) {
+            printf("%d\n", l * w * h);
+        }
+    }
+
+    return 0;
+}
+``
